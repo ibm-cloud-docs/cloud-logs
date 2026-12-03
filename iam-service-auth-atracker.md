@@ -2,7 +2,7 @@
 
 copyright:
   years:  2024, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-03"
 
 keywords:
 
@@ -28,11 +28,11 @@ You must configure the service to service (S2S) authorization in the {{site.data
 
 - You must have access to the target service to manage authorization between services. For more information, see [Permissions to manage authorizations](/docs/atracker?topic=atracker-iam-service-auth#iam-service-auth-permissions).
 
-- The autorization that you define for the {{site.data.keyword.atracker_full_notm}} service requires that you have `Administrator` role for the {{site.data.keyword.logs_full_notm}} target instance.
+- The authorization that you define for the {{site.data.keyword.atracker_full_notm}} service requires that you have `Administrator` role for the {{site.data.keyword.logs_full_notm}} target instance.
 
 - Make sure that you are defining the authorization in the account where the {{site.data.keyword.logs_full_notm}} instance is located.
 
-- If you create an authorization between a service in another account and a target service in your current account, you need to have access only to the target resource. For the source account, you need only the account ID. 
+- If you create an authorization between a service in another account and a target service in your current account, you need to access only the target resource. For the source account, you need only the account ID. 
 
 
 ## Service access roles
@@ -61,7 +61,7 @@ Complete the following steps:
 
     To grant access to all instances and resources in the account, select **All resources**.
 
-    To grant access to a specific instance, select single instance by configuring **Resources based on selected attributes** &gt; **Service Instance**.
+    To grant access to a specific instance, select a single instance by configuring **Resources based on selected attributes** &gt; **Service Instance**.
 
 6. In the *Service Access* section, select **Sender** to assign {{site.data.keyword.atracker_full_notm}} access to the bucket.
 
@@ -102,7 +102,7 @@ ibmcloud iam authorization-policy-create atracker cloud-object-storage "Object W
 
 Where you can set the following parameters to grant access to a single bucket:
 - `TARGET_SERVICE_INSTANCE_NAME`: CRN of the {{site.data.keyword.logs_full_notm}} instance.
-- `SOURCE_SERVICE_ACCOUNT_GUID`: Set the account GUID where {{site.data.keyword.atracker_full_notm}} is configured to send data to the target service. Only use this option if the source service is from another account.
+- `SOURCE_SERVICE_ACCOUNT_GUID`: Set the account GUID where {{site.data.keyword.atracker_full_notm}} is configured to send data to the target service. Use this option only if the source service is from another account.
 
 
 For more information about all of the parameters that are available for this command, see [ibmcloud iam authorization-policy-create](/docs/cli?topic=cli-ibmcloud_commands_iam#ibmcloud_iam_authorization_policy_create).
@@ -113,7 +113,7 @@ For more information about all of the parameters that are available for this com
 {: terraform}
 
 
-Before you can create an authorization by using Terraform, make sure that you have completed the following:
+Before you can create an authorization by using Terraform, make sure that you completed the following:
 
 - Install the Terraform CLI and configure the {{site.data.keyword.cloud_notm}} Provider plug-in for Terraform. For more information, see the tutorial for [Getting started with Terraform on {{site.data.keyword.cloud_notm}}](/docs/ibm-cloud-provider-for-terraform?topic=ibm-cloud-provider-for-terraform-getting-started). The plug-in abstracts the {{site.data.keyword.cloud_notm}} APIs that are used to complete this task.
 - Create a Terraform configuration file that is named `main.tf`. In this file, you define resources by using HashiCorp Configuration Language. For more information, see the [Terraform documentation](https://developer.hashicorp.com/terraform/language){: external}.

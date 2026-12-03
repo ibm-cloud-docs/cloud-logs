@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years:  2024
-lastupdated: "2024-10-09"
+  years:  2024, 2026
+lastupdated: "2026-12-03"
 
 keywords:
 
@@ -16,10 +16,10 @@ subcollection: cloud-logs
 # Managing custom roles
 {: #iam-custom-roles}
 
-The {{site.data.keyword.logs_full_notm}} service maps different sets of actions to different platform roles. However, you might want to combine some of the actions that are currently spread across multiple roles to make assigning meet your custom use case. With a custom role, you can pick and choose actions that are mapped to different roles so that next time you assign access to the service, you don't have to select three different roles.
+The {{site.data.keyword.logs_full_notm}} service maps different sets of actions to different platform roles. However, you might want to combine some of the actions that are currently spread across multiple roles to make assigning meet your custom use case. With a custom role, you can choose actions that are mapped to different roles so that next time you assign access to the service, you don't have to select three different roles.
 {: shortdesc}
 
-You can create new roles that are scoped to the {{site.data.keyword.logs_full_notm}} service. This means that you can't combine actions for two different services in a custom role, but you can combine as many actions that you want into a new role for a single service. After you create a custom role with a name of your choosing, anyone in the account who can assign access to the {{site.data.keyword.logs_full_notm}} service can use that role when assigning access.
+You can create new roles that are scoped to the {{site.data.keyword.logs_full_notm}} service. This means that you cannot combine actions for two different services in a custom role. But you can combine as many actions that you want into a new role for a single service. After you create a custom role with a name of your choosing, anyone in the account who can assign access to the {{site.data.keyword.logs_full_notm}} service can use that role when assigning access to users.
 
 
 ## Permissions to manage custom roles
@@ -46,8 +46,8 @@ Complete the following steps:
 1. In the {{site.data.keyword.cloud}} console, go to **Manage** > **Access (IAM)**, and select **Roles**.
 2. Click **Create**.
 3. Enter a name for your role. This name must be unique within the account. Users see this role name in the console when they assign access to the service.
-4. Enter an ID for the role. This ID is used in the CRN, which is used when assigning access by using the API. The role ID must begin with a capital letter and use only alphanumeric characters.
-5. Optional: Enter a succinct and helpful description that helps the users who are assigning access know what level of access this role assignment gives a user. This descriptionis also displayed in the console when a user assigns access to the service.
+4. Enter an ID for the role. This ID is used in the CRN, which is used when you assign access by using the API. The role ID must begin with a capital letter and use only alphanumeric characters.
+5. Optional: Enter a succinct and helpful description that helps the users who are assigning access know what level of access this role assignment gives a user. This description is also displayed in the console when a user assigns access to the service.
 6. Select a service for the created role.
 7. Review the available actions, and select **Add** for all actions that you want in your new role.
 
@@ -57,7 +57,7 @@ Complete the following steps:
 1. Click **Create** when you're done adding actions.
 
 
-If a service removes an action that you use in a custom role, the custom role is not updated, and might not be valid anymore if the role contained only the removed actions.
+If a service removes an action that you use in a custom role, the custom role is not updated. This might not be valid anymore if the role contained only the removed actions.
 {: note}
 
 If you plan to delete a custom role because it is no longer needed, you must be assigned the `Administrator` role. Deleting a custom role automatically updates access for any users, access groups, or service IDs assigned access by using that role to remove it from any existing policies.
@@ -81,7 +81,7 @@ Where
 --service-name SERVICE_NAME
 :   The name of the service.
 
--a, --actions ROLE_ACTION1,ROLE_ACTION2...
+-a, --actions ROLE_ACTION1, ROLE_ACTION2...
 :   The actions of the role. For more information, see [IAM actions](/docs/cloud-logs?topic=cloud-logs-iam-actions).
 
 -d, --description DESCRIPTION
@@ -105,7 +105,7 @@ ibmcloud iam role-create demo --display-name "Demo custom role" --service-name l
 {: #iam-custom-roles-4}
 {: terraform}
 
-Before you can create custom roles by using Terraform, make sure that you have completed the following:
+Before you can create custom roles by using Terraform, make sure that you completed the following:
 
 - Install the Terraform CLI and configure the {{site.data.keyword.cloud_notm}} Provider plug-in for Terraform. For more information, see the tutorial for [Getting started with Terraform on {{site.data.keyword.cloud}}](/docs/ibm-cloud-provider-for-terraform?topic=ibm-cloud-provider-for-terraform-getting-started). The plug-in abstracts the {{site.data.keyword.cloud_notm}} APIs that are used to complete this task.
 - Create a Terraform configuration file that is named `main.tf`. In this file, you define resources by using HashiCorp Configuration Language. For more information, see the [Terraform documentation](https://developer.hashicorp.com/terraform/language){: external}.
