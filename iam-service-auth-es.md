@@ -2,7 +2,7 @@
 
 copyright:
   years:  2024, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-03"
 
 keywords:
 
@@ -19,7 +19,6 @@ Use {{site.data.keyword.iamlong}} (IAM) to create an authorization that grants {
 {: shortdesc}
 
 
-
 ## Before you begin
 {: #iam-service-auth-es-prereqs}
 
@@ -27,10 +26,9 @@ Use {{site.data.keyword.iamlong}} (IAM) to create an authorization that grants {
 
 - You must have access to the target service to manage authorization between services. For more information, see [Permissions to manage authorizations](/docs/cloud-logs?topic=cloud-logs-iam-service-auth#iam-service-auth-permissions).
 
-- The target service is located always in the account where the authorization is created.
+- The target service is always located in the account where the authorization is created.
 
-- The autorization that you define for the {{site.data.keyword.logs_full_notm}} service requires that you have `Administrator` role for the {{site.data.keyword.messagehub_full}} target.
-
+- The authorization that you define for the {{site.data.keyword.logs_full_notm}} service requires that you have `Administrator` role for the {{site.data.keyword.messagehub_full}} target.
 
 
 ## Service access roles
@@ -63,18 +61,18 @@ Complete the following steps:
 
     * To grant access to all {{site.data.keyword.messagehub_full}} instances and resources in the account, select **All resources**.
 
-    * To grant access to a specific instance, select single instance by configuring **Resources based on selected attributes** &gt; **Service Instance**.
+    * To grant access to a specific instance, select a single instance by configuring **Resources based on selected attributes** &gt; **Service Instance**.
 
 6. In the *Service Access* section, select the role to assign access to the source service that accesses the target service.
 
     Select **Writer** to authorize streaming to {{site.data.keyword.messagehub_full}}.
 
-    If you have the IAM permission to create policies and authorizations, you can grant only the level of access that you have as a user of the target service. For example, if you have viewer access for the target service, you can assign only the viewer role for the authorization. If you attempt to assign a higher permission such as administrator, it might appear that permission is granted, however, only the highest level permission you have for the target service, that is viewer, will be assigned.
+    If you have the IAM permission to create policies and authorizations, you can grant only the level of access that you have as a user of the target service. For example, if you have viewer access for the target service, you can assign only the viewer role for the authorization. If you attempt to assign a higher permission such as administrator, it might appear that permission is granted. However, only the highest level permission you have for the target service, that is the viewer, is assigned.
     {: important}
 
 7. Click **Authorize**.
 
-If you create an authorization between a service in another account and a target service in your current account, you need to have access only to the target resource. For the source account, you need only the account number. 
+If you create an authorization between a service in another account and a target service in your current account, you need access only to the target resource. For the source account, you need only the account number. 
 {: note}
 
 ## Creating an authorization by using the CLI
@@ -99,7 +97,7 @@ For more information about all of the parameters that are available for this com
 {: terraform}
 
 
-Before you can create an authorization by using Terraform, make sure that you have completed the following:
+Before you can create an authorization by using Terraform, make sure that you completed the following:
 
 - Install the Terraform CLI and configure the {{site.data.keyword.cloud_notm}} Provider plug-in for Terraform. For more information, see the tutorial for [Getting started with Terraform on {{site.data.keyword.cloud_notm}}](/docs/ibm-cloud-provider-for-terraform?topic=ibm-cloud-provider-for-terraform-getting-started). The plug-in abstracts the {{site.data.keyword.cloud_notm}} APIs that are used to complete this task.
 - Create a Terraform configuration file that is named `main.tf`. In this file, you define resources by using HashiCorp Configuration Language. For more information, see the [Terraform documentation](https://developer.hashicorp.com/terraform/language){: external}.

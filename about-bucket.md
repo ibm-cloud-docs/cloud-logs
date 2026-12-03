@@ -2,7 +2,7 @@
 
 copyright:
   years:  2024, 2026
-lastupdated: "2026-11-23"
+lastupdated: "2026-12-03"
 
 keywords:
 
@@ -16,14 +16,14 @@ subcollection: cloud-logs
 # Configuring buckets for long term storage and search
 {: #about-bucket}
 
-{{site.data.keyword.logs_full_notm}} uses {{site.data.keyword.cos_full_notm}} buckets to store data and metrics for long term storage and search.
+{{site.data.keyword.logs_full_notm}} uses {{site.data.keyword.cos_full_notm}} buckets to store data and metrics for long-term storage and search.
 {: shortdesc}
 
 
 ## About buckets
 {: #about-bucket-ov}
 
-{{site.data.keyword.cos_full_notm}} is a highly available, durable, and secure platform for storing unstructured data. The files that are uploaded into {{site.data.keyword.cos_full_notm}} are called objects. Objects can be anywhere from a few bytes up to 10TB. They are organized into buckets that serve as containers for objects, and which can be configured independently from one another in terms of locations, resiliency, billing rates, security, and object lifecycle. For more information, see [What is {{site.data.keyword.cos_full_notm}}?](/docs/cloud-object-storage?topic=cloud-object-storage-about-cloud-object-storage).
+{{site.data.keyword.cos_full_notm}} is a highly available, durable, and secure platform for storing unstructured data. The files that are uploaded into {{site.data.keyword.cos_full_notm}} are called objects. Objects can be anywhere from a few bytes up to 10 TB. They are organized into buckets that serve as containers for objects, and which can be configured independently from one another in terms of locations, resiliency, billing rates, security, and object lifecycle. For more information, see [What is {{site.data.keyword.cos_full_notm}}?](/docs/cloud-object-storage?topic=cloud-object-storage-about-cloud-object-storage).
 
 To manage buckets, your user must be granted permissions to work with buckets on the {{site.data.keyword.cos_full_notm}} instance. For more information about roles, see [Identity and Access Management roles](/docs/cloud-object-storage?topic=cloud-object-storage-iam).
 
@@ -56,7 +56,7 @@ For each {{site.data.keyword.logs_full_notm}} instance, you can configure 1 data
 You can configure the data and metrics buckets in the same region or in a different region from your {{site.data.keyword.logs_full_notm}} instance. The buckets and the {{site.data.keyword.logs_full_notm}} instance can be in the same account or in different accounts.
 {: note}
 
-You should create a bucket with _Cross Region_ resiliency to store and access data across multiple geographical regions to ensure high availability, durability, and disaster recovery capabilities. See [Creating and modifying {{site.data.keyword.cos_full_notm}} buckets](/docs/cloud-object-storage?topic=cloud-object-storage-endpoints#endpoints-geo).
+You must create a bucket with _Cross Region_ resiliency to store and access data across multiple geographical regions to ensure high availability, durability, and disaster recovery capabilities. See [Creating and modifying {{site.data.keyword.cos_full_notm}} buckets](/docs/cloud-object-storage?topic=cloud-object-storage-endpoints#endpoints-geo).
 
 You can configure the same bucket as your data bucket and your metrics bucket. However, consider the following recommendations:
 
@@ -68,25 +68,25 @@ Use separate buckets for logs and metrics if you have different data retention r
 
 You are responsible for the bucket and the data that is uploaded into the buckets. You decide for how long you want to keep the data in a bucket.
 
-- Compliance, corporate and industry requirements are key inputs to help define how long to keep the data for.
+- Compliance, corporate, and industry requirements are key inputs to help define how long to keep the data for.
 
 - In {{site.data.keyword.cos_full_notm}}, you can configure object lifecycle policies, including tags, to automatically delete files from your buckets.
 
-Deleted data will no longer be queryable. Ensure that you no longer require the deleted data for any queries or processes before removing it.
+You cannot query any deleted data. You must ensure that you no longer require the deleted data for any queries or processes before removing it.
 {: attention}
 
-To use different object lifecycle periods for metrics and logs data, you must use different buckets to handle your log data and your metrics data separately, and configure the lifecycle policies appropriately.
+To use different object lifecycle periods for metrics and logs data, you must use different buckets to handle your log data and your metrics data separately, and configure the lifecycle policies.
 {: tip}
 
-To use different lifecycle periods for logs data ingested through different data pipelines, you must configure archive retention tags in {{site.data.keyword.logs_full_notm}} and lifecycle policies filtering by tag appropriately.
+To use different lifecycle periods for logs data ingested through different data pipelines, you must configure archive retention tags in {{site.data.keyword.logs_full_notm}} and lifecycle policies filtering by tag.
 {: tip}
 
-While all data stored in {{site.data.keyword.cos_full_notm}} is automatically encrypted using randomly generated keys, some workloads require that the keys can be rotated, deleted, or otherwise controlled by a key management system (KMS) like {{site.data.keyword.keymanagementservicefull}}. Data at rest is encrypted with automatic provider-side Advanced Encryption Standard (AES) 256-bit encryption and the Secure Hash Algorithm (SHA)-256 hash. Data in motion is secured by using the built-in carrier grade Transport Layer Security/Secure Sockets Layer (TLS/SSL) or SNMPv3 with AES encryption. If you want more control over encryption, you can make use of {{site.data.keyword.keymanagementservicefull}} to manage generated or "bring your own" keying. For more information, see [Encrypting a bucket with {{site.data.keyword.keymanagementservicefull}}](/docs/cloud-object-storage?topic=cloud-object-storage-tutorial-kp-encrypt-bucket) and [Key-protect COS Integration](/docs/key-protect?topic=key-protect-integrate-cos).
+All data stored in {{site.data.keyword.cos_full_notm}} is automatically encrypted using randomly generated keys. But some workloads require that the keys are rotated, deleted, or otherwise controlled by a key management system (KMS) like {{site.data.keyword.keymanagementservicefull}}. Data at rest is encrypted with automatic provider-side Advanced Encryption Standard (AES) 256-bit encryption and the Secure Hash Algorithm (SHA)-256 hash. Data in motion is secured by using the built-in carrier grade Transport Layer Security or Secure Sockets Layer (TLS/SSL) or SNMPv3 with AES encryption. If you want more control over encryption, you must use {{site.data.keyword.keymanagementservicefull}} to manage generated or "bring your own" keying. For more information, see [Encrypting a bucket with {{site.data.keyword.keymanagementservicefull}}](/docs/cloud-object-storage?topic=cloud-object-storage-tutorial-kp-encrypt-bucket) and [Key-protect COS Integration](/docs/key-protect?topic=key-protect-integrate-cos).
 
 {{site.data.keyword.logs_full_notm}} supports server-side encryption (SSE) per bucket.
 {: important}
 
-Notice that data that is stored in the data bucket includes data across all TCO data pipelines: data from {{site.data.keyword.frequent-search}}, {{site.data.keyword.monitoring}} and {{site.data.keyword.compliance}}. If the data must be protected by a customer-managed encryption only, then [TCO policies](/docs/cloud-logs?topic=cloud-logs-tco-optimizer) need to be configured to exclusively process data through the {{site.data.keyword.monitoring}} or {{site.data.keyword.compliance}} data pipelines. For more information, see [Configuring the TCO Optimizer](/docs/cloud-logs?topic=cloud-logs-tco-optimizer).
+Notice that data that is stored in the data bucket includes data across all TCO data pipelines: data from {{site.data.keyword.frequent-search}}, {{site.data.keyword.monitoring}} and {{site.data.keyword.compliance}}. If the data must be protected by a customer-managed encryption only, then [TCO policies](/docs/cloud-logs?topic=cloud-logs-tco-optimizer) need to be configured to exclusively process data. This can be done through the {{site.data.keyword.monitoring}} or {{site.data.keyword.compliance}} data pipelines. For more information, see [Configuring the TCO Optimizer](/docs/cloud-logs?topic=cloud-logs-tco-optimizer).
 {: attention}
 
 The {{site.data.keyword.cos_full_notm}} service is billed separately from {{site.data.keyword.logs_full_notm}}. {{site.data.keyword.cos_full_notm}} storage costs are determined by the [pricing plan](https://cloud.ibm.com/objectstorage/create#pricing){: external} that you choose for the {{site.data.keyword.cos_full_notm}} instance.
@@ -105,7 +105,6 @@ For more information, see:
 - [Creating a cross-account S2S authorization to grant access to a bucket when the {{site.data.keyword.logs_full_notm}} instance and the bucket are in different accounts](/docs/cloud-logs?topic=cloud-logs-iam-service-auth-cos-crossacc).
 
 
-
 ## Data bucket
 {: #about-bucket-data}
 
@@ -117,9 +116,9 @@ You can configure a data bucket for an {{site.data.keyword.logs_full_notm}} inst
 
 - You must configure the **direct endpoint** as the bucket endpoint.
 
-    Direct endpoints are used for requests originating from resources within VPCs. Direct endpoints provide better performance over Public endpoints and do not incur charges for any outgoing or incoming bandwidth even if the traffic is cross regions or across data centers. For more information, see [Endpoint Types](/docs/cloud-object-storage?topic=cloud-object-storage-endpoints#advanced-endpoint-types).
+    Direct endpoints are used for requests originating from resources within the VPCs. Direct endpoints provide better performance over Public endpoints and do not incur charges for any outgoing or incoming bandwidth even if the traffic is cross regions or across data centers. For more information, see [Endpoint Types](/docs/cloud-object-storage?topic=cloud-object-storage-endpoints#advanced-endpoint-types).
 
-- You are responsible for the maintenance of the data bucket. In {{site.data.keyword.logs_full_notm}}, you can use {{site.data.keyword.cos_full_notm}} object tags to help you manage automatically the log data in a bucket. For more information, see [Deleting files from the data bucket](#about-bucket-cl-data-bucket-maintain).
+- You are responsible for the maintenance of the data bucket. In {{site.data.keyword.logs_full_notm}}, you can use {{site.data.keyword.cos_full_notm}} object tags to help you automatically manage the log data in a bucket. For more information, see [Deleting files from the data bucket](#about-bucket-cl-data-bucket-maintain).
 
 
 ### Files uploaded to the data bucket
@@ -140,7 +139,7 @@ cx/parquet/v1/_manifest/team_id=<TEAM>/dt=<DT>/hr=<HR>/_manifest/UUID.manifest
 {: codeblock}
 
 
-For example:
+Example:
 
 ```text
 cx/parquet/v1/team_id=58/dt=2024-12-18/hr=14/_manifest/df7bda51-9a1a-4c67-9f4d-b17f93ec4fd1.manifest
@@ -149,18 +148,17 @@ cx/parquet/v1/team_id=58/dt=2024-12-18/hr=14/710bb5f8-0cfc-4706-8aec-27ec7d993af
 {: screen}
 
 
-
 ### Deleting files from the data bucket
 {: #about-bucket-cl-data-bucket-maintain}
 
-In {{site.data.keyword.cos_full_notm}}, you can define expiration rules (lifecycle policies) on buckets. An expiration rule deletes objects after a defined period (from the object creation date). The expiration rules for each bucket are evaluated once every 24 hours. Any object that qualifies for expiration (based on the objects' expiration date) will be queued for deletion. The deletion of expired objects begins the following day and will typically take less than 24 hours.
+In {{site.data.keyword.cos_full_notm}}, you can define expiration rules (lifecycle policies) on buckets. An expiration rule deletes objects after a defined period (from the object creation date). The expiration rules for each bucket are evaluated once every 24 hours. Any object that qualifies for expiration (based on the objects' expiration date) are queued for deletion. The deletion of expired objects begins the following day and typically takes less than 24 hours.
 - You can configure expiration rules that can limit the scope of the rule by using one or more filters such as an object prefix, an object tags, or an object size.
 - You can use tags as a filter option that allows expiration rules to apply to objects that contain a matching tag. The tag filter is provided as a container that specifies a key string and value string. The key string must be less than 128 characters.
-- If no prefix, tag or object size is configured, the policy will apply to all objects in the bucket.
+- If no prefix, tag or object size is configured, the policy is applied to all objects in the bucket.
 
 For more information, see [Deleting stale data with expiration rules](/docs/cloud-object-storage?topic=cloud-object-storage-expiry).
 
-In {{site.data.keyword.cos_full_notm}}, you can configure expiration rules (lifecycle policies) to manage automatically the deletion of object files based on number of days since the object creation date. However, if you want a more granular control on the data that is kept for search in the data bucket and delete files automatically by using different retention periods on the data, you must configure in {{site.data.keyword.cos_full_notm}} expiration rules that limit the scope by using the object tag `ICL_ARCHIVE_RETENTION` and use the tag values that you define in your {{site.data.keyword.logs_full_notm}} instance.
+In {{site.data.keyword.cos_full_notm}}, you can configure expiration rules (lifecycle policies) to automatically manage the deletion of object files based on number of days since the object creation date. However, if you want a more granular control on the data that is kept for search in the data bucket and delete files automatically by using different retention periods on the data, you must configure in {{site.data.keyword.cos_full_notm}} expiration rules that limit the scope by using the object tag `ICL_ARCHIVE_RETENTION` and use the tag values that you define in your {{site.data.keyword.logs_full_notm}} instance.
 {: note}
 
 To use archive retention tags, you must complete the following steps:
@@ -180,7 +178,7 @@ To use archive retention tags, you must complete the following steps:
 
     The value string must be less than 256 characters. For example, you can use values like `high`, `medium`, and `low`.
 
-    Make sure the tag names that you configure in {{site.data.keyword.logs_full_notm}} match the tag values you set in the expiration policies in your bucket. Tag values are case-sensitive.
+    Make sure the tag names that you configure in {{site.data.keyword.logs_full_notm}} match the tag values that you set in the expiration policies in your bucket. Tag values are case-sensitive.
     {: attention}
 
 3. In {{site.data.keyword.logs_full_notm}}, configure 1 or more TCO policies and define the object tag to use with the data selected in the policy. If no tag is configured, the `default` tag is used.
@@ -213,20 +211,20 @@ The following storage classes are not supported by {{site.data.keyword.logs_full
 ### Archive rules
 {: #cos_databucket_archiverules}
 
-{{site.data.keyword.cos_full_notm}} allows you to define [archive rules](/docs/cloud-object-storage?topic=cloud-object-storage-archive) on buckets that archive objects automatically after the defined time period. Archived objects have a lower cost than regular objects, but need to be restored before they can be read again.
+{{site.data.keyword.cos_full_notm}} allows you to define [archive rules](/docs/cloud-object-storage?topic=cloud-object-storage-archive) on buckets that archive objects automatically after the defined time period. Archived objects have a lesser cost than regular objects, but need to be restored before they can be read again.
 
 {{site.data.keyword.logs_full_notm}} cannot read archived objects. {{site.data.keyword.logs_full_notm}} searching of archived objects in the [All Logs](/docs/cloud-logs?topic=cloud-logs-query-data#query-data-all-logs) view, or querying in [Archive queries](/docs/cloud-logs?topic=cloud-logs-query-archive-data-bucket), returns an error message.
 
 {{site.data.keyword.cos_full_notm}} buckets used as {{site.data.keyword.logs_full_notm}} data buckets must not define archive rules that immediately archive objects, or archive objects within a few hours.
 
-If you do not need to search logs older than a certain time period, for example, a month, you can define an {{site.data.keyword.cos_full_notm}} archive rule to archive objects older that the time period required for searching. Do not configure archiving for a period of less than 7 days.
+If you do not need to search logs older than a certain time period, for example, a month, you can define an {{site.data.keyword.cos_full_notm}} archive rule to archive objects older than the time period required for searching. Do not configure archiving for less than 7 days.
 
 By archiving data that you do not need to search, you can retain the log data at a reduced cost. If required, you can [restore archived objects](/docs/cloud-object-storage?topic=cloud-object-storage-archive#archive-restore-cli) if you need to search the data by using {{site.data.keyword.logs_full_notm}} in the future.
 
 ### Successful read activity tracking events
 {: #cos_databucket_readevents}
 
-{{site.data.keyword.atracker_full_notm}} drops successful `cloud-object-storage.object.read` events that are initiated by {{site.data.keyword.logs_full_notm}} instances because they are not needed. When reviewing activity tracking events related to {{site.data.keyword.logs_full_notm}} activity, you will not see see successful `cloud-object-storage.object.read` events.
+{{site.data.keyword.atracker_full_notm}} drops successful `cloud-object-storage.object.read` events that are initiated by {{site.data.keyword.logs_full_notm}} instances because they are not needed. When you review activity tracking events related to {{site.data.keyword.logs_full_notm}} activity, you will not see successful `cloud-object-storage.object.read` events.
 
 
 ## Metrics bucket
