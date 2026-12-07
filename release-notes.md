@@ -2,7 +2,7 @@
 
 copyright:
   years:  2024, 2026
-lastupdated: "2026-12-03"
+lastupdated: "2026-12-07"
 
 keywords: IBM cloud logs, cloud logs changes
 
@@ -19,6 +19,28 @@ content-type: release-note
 
 Use these release notes to learn about the latest updates to {{site.data.keyword.logs_full}}.
 {: shortdesc}
+
+
+## 07 Dec 2026
+{: #cloud-logs-dec0726}
+{: release-note}
+
+Functional updates and fixes made available on 10 Nov 2026 are now available in more regions.
+
+:   Regions supporting new functionality and fixes:
+
+    * Mumbai (`in-mum`)
+    * Chennai (`in-che`)
+    * Montreal (`ca-mon`)
+    * Sydney (`au-syd`)
+    * Sao Paulo (`br-sao`)
+    * Madrid (`eu-es`)
+    * Toronto (`ca-tor`)
+    * Osaka (`jp-osa`)
+    * London (`eu-gb`)
+    * Frankfurt (`eu-de`)
+    * Tokyo (`jp-tok`)
+    * Washington, DC (`us-east`)
 
 
 ## 03 Dec 2026
