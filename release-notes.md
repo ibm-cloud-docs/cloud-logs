@@ -2,7 +2,7 @@
 
 copyright:
   years:  2024, 2026
-lastupdated: "2026-12-07"
+lastupdated: "2026-12-08"
 
 keywords: IBM cloud logs, cloud logs changes
 
@@ -20,6 +20,27 @@ content-type: release-note
 Use these release notes to learn about the latest updates to {{site.data.keyword.logs_full}}.
 {: shortdesc}
 
+## 08 Dec 2026
+{: #cloud-logs-dec0826}
+{: release-note}
+
+Functional updates and fixes made available on 10 Nov 2026 are now available in more regions.
+
+:   Regions supporting new functionality and fixes:
+
+    * Mumbai (`in-mum`)
+    * Chennai (`in-che`)
+    * Montreal (`ca-mon`)
+    * Sydney (`au-syd`)
+    * Sao Paulo (`br-sao`)
+    * Madrid (`eu-es`)
+    * Toronto (`ca-tor`)
+    * Osaka (`jp-osa`)
+    * London (`eu-gb`)
+    * Frankfurt (`eu-de`)
+    * Tokyo (`jp-tok`)
+    * Washington, DC (`us-east`)
+    * US South (`us-south`)
 
 ## 07 Dec 2026
 {: #cloud-logs-dec0726}
@@ -42,7 +63,6 @@ Functional updates and fixes made available on 10 Nov 2026 are now available in 
     * Tokyo (`jp-tok`)
     * Washington, DC (`us-east`)
 
-
 ## 03 Dec 2026
 {: #cloud-logs-dec0326}
 {: release-note}
@@ -63,7 +83,6 @@ Functional updates and fixes made available on 10 Nov 2026 are now available in 
     * Frankfurt (`eu-de`)
     * Tokyo (`jp-tok`)
 
-
 ## 02 Dec 2026
 {: #cloud-logs-dec0226}
 {: release-note}
@@ -83,7 +102,6 @@ Functional updates and fixes made available on 10 Nov 2026 are now available in 
     * London (`eu-gb`)
     * Frankfurt (`eu-de`)
 
-
 ## 01 Dec 2026
 {: #cloud-logs-dec0126}
 {: release-note}
@@ -102,7 +120,6 @@ Functional updates and fixes made available on 10 Nov 2026 are now available in 
     * Osaka (`jp-osa`)
     * London (`eu-gb`)
 
-
 ## 23 Nov 2026
 {: #cloud-logs-nov1926}
 {: release-note}
@@ -120,7 +137,6 @@ Functional updates and fixes made available on 10 Nov 2026 are now available in 
     * Toronto (`ca-tor`)
     * Osaka (`jp-osa`)
 
-
 ## 19 Nov 2026
 {: #cloud-logs-nov1926}
 {: release-note}
@@ -137,7 +153,6 @@ Functional updates and fixes made available on 10 Nov 2026 are now available in 
     * Madrid (`eu-es`)
     * Toronto (`ca-tor`)
 
-
 ## 18 Nov 2026
 {: #cloud-logs-nov1826}
 {: release-note}
@@ -153,7 +168,6 @@ Functional updates and fixes made available on 10 Nov 2026 are now available in 
     * Sao Paulo (`br-sao`)
     * Madrid (`eu-es`)
 
-
 ## 17 Nov 2026
 {: #cloud-logs-nov1726}
 {: release-note}
@@ -168,7 +182,6 @@ Functional updates and fixes made available on 10 Nov 2026 are now available in 
     * Sydney (`au-syd`)
     * Sao Paulo (`br-sao`)
     
-
 ## 16 Nov 2026
 {: #cloud-logs-nov1626}
 {: release-note}
@@ -182,7 +195,6 @@ Functional updates and fixes made available on 10 Nov 2026 are now available in 
     * Montreal (`ca-mon`)
     * Sydney (`au-syd`)
 
-
 ## 12 Nov 2026
 {: #cloud-logs-nov1226}
 {: release-note}
@@ -195,7 +207,6 @@ Functional updates and fixes made available on 10 Nov 2026 are now available in 
     * Chennai (`in-che`)
     * Montreal (`ca-mon`)
 
-
 ## 11 Nov 2026
 {: #cloud-logs-nov1126}
 {: release-note}
@@ -207,7 +218,6 @@ Functional updates and fixes made available on 10 Nov 2026 are now available in 
     * Mumbai (`in-mum`)
     * Chennai (`in-che`)
     
-
 ## 10 November 2026
 {: #cloud-logs-nov1026}
 {: release-note}
@@ -308,13 +318,11 @@ New features are included in this release.
 
     * Resized and streamlined dashboard.
 
-
 ## 26 October 2026
 {: #cloud-logs-oct2626}
 {: release-note}
 
 The newly released {{site.data.keyword.logs_full_notm}} CLI plugin version 0.7.0 includes a context request header in all REST API requests.
-
 
 
 
@@ -325,14 +333,12 @@ The newly released {{site.data.keyword.logs_full_notm}} CLI plugin version 0.7.0
 
 Release of the {{site.data.keyword.logs_full_notm}} CLI plugin version 0.6.0, which includes the security remediation for CVE-2024-24790.
 
-
 ## 21 August 2026
 {: #cloud-logs-aug2126}
 {: release-note}
 
 Release of the {{site.data.keyword.agent}} version 1.9.1
 :   For more information, see the [Release notes for the {{site.data.keyword.agent}}](/docs/cloud-logs?topic=cloud-logs-release-notes-agent#logs-router-agent-aug2126)
-
 
 ## 13 July 2026
 {: #cloud-logs-jul1326}
@@ -365,7 +371,6 @@ Functional updates and fixes made available on 26 May 2026 are now available in 
     * US South (`us-south`)
     * Mumbai (`in-mum`)
 
-
 ## 16 June 2026
 {: #cloud-logs-june1626}
 {: release-note}
@@ -387,7 +392,6 @@ Functional updates and fixes made available on 26 May 2026 are now available in 
     * Tokyo (`jp-tok`)
     * US South (`us-south`)
 
-
 ## 15 June 2026
 {: #cloud-logs-june1526}
 {: release-note}
@@ -408,7 +412,6 @@ Functional updates and fixes made available on 26 May 2026 are now available in 
     * Washington, DC (`us-east`)
     * Tokyo (`jp-tok`)
 
-
 ## 11 June 2026
 {: #cloud-logs-june1126}
 {: release-note}
@@ -428,7 +431,6 @@ Functional updates and fixes made available on 26 May 2026 are now available in 
     * Osaka (`jp-osa`)
     * Washington, DC (`us-east`)
 
-
 ## 10 June 2026
 {: #cloud-logs-june1026}
 {: release-note}
@@ -447,7 +449,6 @@ Functional updates and fixes made available on 26 May 2026 are now available in 
     * Madrid (`eu-es`)
     * Osaka (`jp-osa`)
 
-
 ## 09 June 2026
 {: #cloud-logs-june0926}
 {: release-note}
@@ -465,7 +466,6 @@ Functional updates and fixes made available on 26 May 2026 are now available in 
     * London (`eu-gb`)
     * Madrid (`eu-es`)
 
-
 ## 08 June 2026
 {: #cloud-logs-june0826}
 {: release-note}
@@ -482,7 +482,6 @@ Functional updates and fixes made available on 26 May 2026 are now available in 
     * Sydney (`au-syd`)
     * London (`eu-gb`)
 
-
 ## 04 June 2026
 {: #cloud-logs-june0426}
 {: release-note}
@@ -498,7 +497,6 @@ Functional updates and fixes made available on 26 May 2026 are now available in 
     * Toronto (`ca-tor`)
     * Sydney (`au-syd`)
 
-
 ## 03 June 2026
 {: #cloud-logs-june0326}
 {: release-note}
@@ -513,7 +511,6 @@ Functional updates and fixes made available on 26 May 2026 are now available in 
     * Montreal (`ca-mon`)
     * Toronto (`ca-tor`)
 
-
 ## 02 June 2026
 {: #cloud-logs-june0226}
 {: release-note}
@@ -527,7 +524,6 @@ Functional updates and fixes made available on 26 May 2026 are now available in 
     * Frankfurt (`eu-de`)
     * Montreal (`ca-mon`)
 
-
 ## 01 June 2026
 {: #cloud-logs-june0126}
 {: release-note}
@@ -540,7 +536,6 @@ Functional updates and fixes made available on 26 May 2026 are now available in 
     * Chennai (`in-che`)
     * Frankfurt (`eu-de`)
 
-
 ## 29 May 2026
 {: #cloud-logs-may2926}
 {: release-note}
@@ -551,7 +546,6 @@ Functional updates and fixes made available on 26 May 2026 are now available in 
 
     * Sao Paulo (`br-sao`)
     * Chennai (`in-che`)
-
 
 ## 26 May 2026
 {: #cloud-logs-may2626}
@@ -572,13 +566,11 @@ Functional updates and fixes are available in the Sao Paulo (`br-sao`) region on
 
     * Improved usability and navigation across the *Parsing Rules* and *Enrichment* pages. For more information, see [Parsing Rules](/docs/cloud-logs?topic=cloud-logs-rules_groups) and [Enrichment](/docs/cloud-logs?topic=cloud-logs-enrich-howto).
 
-
 ## 20 May 2026
 {: #cloud-logs-may2026}
 {: release-note}
 
    API and Terraform support for the Tag retention feature. For more information, see [Configuring archive retention tags to manage data retention](/docs/cloud-logs?topic=cloud-logs-retention-tags).
-
 
 ## 18 May 2026
 {: #cloud-logs-may1826}
@@ -602,12 +594,9 @@ Functional updates and fixes made available on 09 April 2026 are now available i
     * Washington, DC (`us-east`)
     * US South (`us-south`)
 
-
-
 ## 14 May 2026
 {: #cloud-logs-may1426}
 {: release-note}
-
 
 Functional updates and fixes made available on 09 April 2026 are now available in more regions.
 
@@ -624,7 +613,6 @@ Functional updates and fixes made available on 09 April 2026 are now available i
     * Tokyo (`jp-tok`)
     * Toronto (`ca-tor`)
     * Washington, DC (`us-east`)
-
 
 ## 12 May 2026
 {: #cloud-logs-may1226}
@@ -649,7 +637,6 @@ Functional updates and fixes made available on 09 April 2026 are now available i
     * Tokyo (`jp-tok`)
     * Toronto (`ca-tor`)
 
-
 ## 11 May 2026
 {: #cloud-logs-may1126}
 {: release-note}
@@ -668,7 +655,6 @@ Functional updates and fixes made available on 09 April 2026 are now available i
     * Osaka (`jp-osa`)
     * Tokyo (`jp-tok`)
 
-
 ## 29 April 2026
 {: #cloud-logs-april2926}
 {: release-note}
@@ -686,7 +672,6 @@ Functional updates and fixes made available on 09 April 2026 are now available i
     * Frankfurt (`eu-de`)
     * Osaka (`jp-osa`)
 
-
 ## 23 April 2026
 {: #cloud-logs-april2326}
 {: release-note}
@@ -703,7 +688,6 @@ Functional updates and fixes made available on 09 April 2026 are now available i
     * Madrid (`eu-es`)
     * Frankfurt (`eu-de`)
 
-
 ## 22 April 2026
 {: #cloud-logs-april2226}
 {: release-note}
@@ -718,7 +702,6 @@ Functional updates and fixes made available on 09 April 2026 are now available i
     * Sao Paulo (`br-sao`)
     * Madrid (`eu-es`)
     * Frankfurt (`eu-de`)
-
 
 ## 16 April 2026
 {: #cloud-logs-april1626}
@@ -758,7 +741,6 @@ Functional updates and fixes made available on 09 April 2026 are now available i
     * Montreal (`ca-mon`)
     * Chennai (`in-che`)
     * Sydney (`au-syd`)
-
 
 ## 13 April 2026
 {: #cloud-logs-april1326}
@@ -805,7 +787,6 @@ Functional updates and fixes are available in the Chennai (`in-che`) region only
     * Metrics Explorer is now available as a drawer that allows to search metrics and labels, explore related metrics, and analyze data by name, label, or value.
 
 
-
 ## 6 April 2026
 {: #cloud-logs-apr0626}
 {: release-note}
@@ -833,7 +814,6 @@ Release of the {{site.data.keyword.agent}} version 1.8.0
 
 Chennai support
 :   The {{site.data.keyword.logs_full_notm}} service is fully supported in the Chennai (`in-che`) region.
-
 
 ## 15 December 2025
 {: #cloud-logs-dec1525}
@@ -884,7 +864,6 @@ Functional updates and fixes made available on 17 October 2025 are now available
     * Washington, DC (`us-east`)
 
     For more information about the changes, see the [17 October 2025 Release notes](#cloud-logs-oct1725)
-
 
 ## 13 November 2025
 {: #cloud-logs-nov1325}
@@ -965,7 +944,6 @@ Functional updates and fixes made available on 17 October 2025 are now available
     * Sydney (`au-syd`)
 
     For more information about the changes, see the [17 October 2025 Release notes](#cloud-logs-oct1725)
-
 
 ## 30 October 2025
 {: #cloud-logs-oct3025}
@@ -1101,7 +1079,6 @@ Release of the {{site.data.keyword.agent}} version 1.6.0
 {: #cloud-logs-may1625}
 {: release-note}
 
-
 [DataPrime] DataPrime enhancements
 :   DataPrime now support the [`multigrouby` operator](/docs/cloud-logs?topic=cloud-logs-dataprime-ref-operators#multigroupby).
 
@@ -1225,8 +1202,6 @@ Fixes implemented
 :   The following issue is resolved.
     - Fixed custom dashboards displaying "Something went wrong" when selecting Analyze and Alert.
 
-
-
 ## 18 September 2024
 {: #cloud-logs-sep1824}
 {: release-note}
@@ -1248,7 +1223,6 @@ Documentation updates affecting {{site.data.keyword.logs_full_notm}} and {{site.
 Osaka (`jp-osa`) and Sao Paulo (`br-sao`) region support
 :   Osaka and Sao Paulo are now online regions for the {{site.data.keyword.logs_full_notm}} service in the {{site.data.keyword.cloud_notm}}. {{site.data.keyword.logs_full_notm}} instances can now be provisioned in Osaka and Sao Paulo.
 
-
 ## 22 August 2024
 {: #cloud-logs-aug2224}
 {: release-note}
@@ -1269,7 +1243,6 @@ Washington (`us-east`) and Dallas (`us-south`) region support
 
 Toronto (`ca-tor`) region support
 :   Toronto is now an online region for the {{site.data.keyword.logs_full_notm}} service in the {{site.data.keyword.cloud_notm}}. {{site.data.keyword.logs_full_notm}} instances can now be provisioned in Toronto.
-
 
 ## 24 June 2024
 {: #cloud-logs-jun2424}
