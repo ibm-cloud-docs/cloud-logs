@@ -2,7 +2,7 @@
 
 copyright:
   years:  2024, 2026
-lastupdated: "2026-12-08"
+lastupdated: "2026-12-10"
 
 keywords: IBM cloud logs, cloud logs changes
 
@@ -62,6 +62,14 @@ Functional updates and fixes made available on 10 Nov 2026 are now available in 
     * Frankfurt (`eu-de`)
     * Tokyo (`jp-tok`)
     * Washington, DC (`us-east`)
+
+## 07 December 2026
+{: #cloud-logs-dec0726}
+{: release-note}
+
+Release of the {{site.data.keyword.agent}} version 1.9.2
+:   For more information, see the [Release notes for the {{site.data.keyword.agent}}](/docs/cloud-logs?topic=cloud-logs-release-notes-agent#logs-router-agent-dec0726)
+
 
 ## 03 Dec 2026
 {: #cloud-logs-dec0326}
