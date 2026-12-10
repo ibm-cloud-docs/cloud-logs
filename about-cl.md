@@ -2,7 +2,7 @@
 
 copyright:
   years:  2024, 2026
-lastupdated: "2026-10-28"
+lastupdated: "2026-12-10"
 
 keywords:
 
@@ -153,7 +153,7 @@ Data is stored in {{site.data.keyword.cos_full_notm}} in a search-friendly forma
 
 Prompted help is available to construct queries for complex analysis.
 
-For more information, see [Querying data](/docs/cloud-logs?topic=cloud-logs-query-data&interface=ui).
+For more information, see [Querying data](/docs/cloud-logs?topic=cloud-logs-query-archive-data-bucket&interface=ui).
 
 ## Improving operational visibility to gain insights for better analysis
 {: #about-cl-config}
