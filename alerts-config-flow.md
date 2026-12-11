@@ -2,7 +2,7 @@
 
 copyright:
   years:  2024, 2026
-lastupdated: "2026-10-16"
+lastupdated: "2026-12-10"
 
 keywords:
 
@@ -37,7 +37,6 @@ Some uses of flow alerts include:
 
 * Optimized resource utilization: You will save significant time and resources by reducing false alerts and enabling root cause identification. This optimization lets your team focus on more strategic tasks, rather than being occupied with a constant stream of false alerts.
 
-
 ## Understanding flow logs building blocks
 {: #flow-logs-bb}
 
@@ -50,7 +49,6 @@ A group represents a logical combination of individual user-defined alerts. The 
 A stage represents alert groups that need to trigger within a specified timeframe. Multiple groups can be present in a stage.
 
 ![Example flow logs stages](/images/flow-logs-stages.png "Flow logs stages in flow builder tool"){: caption="Flow logs stages in flow builder tool" caption-side="bottom"}
-
 
 ## Flow logs limitations
 {: #flow-logs-limits}
@@ -69,7 +67,6 @@ Flow logs have the following limitations:
 
    * [Notify immediately alerts](/docs/cloud-logs?topic=cloud-logs-alerts-config-standard)
 
-
 ## Prereqs
 {: #alerts-config-prereqs}
 {: ui}
@@ -77,7 +74,6 @@ Flow logs have the following limitations:
 - Learn about alerts in {{site.data.keyword.logs_full_notm}}. For more information, see [Alerting](/docs/cloud-logs?topic=cloud-logs-alerts).
 - Check that you have an [{{site.data.keyword.en_short}} instance](/catalog/services/event-notifications){: external} that is in the same account as your {{site.data.keyword.logs_full_notm}} instance and permisions to configure resources in the {{site.data.keyword.en_short}} instance.
 - Check that the outbound integration between the {{site.data.keyword.logs_full_notm}} instance and the {{site.data.keyword.en_short}} instance is configured. For more information, see [Configuring an outbound integration to connect](/docs/cloud-logs?topic=cloud-logs-event-notifications-configure).
-
 
 ## Launch alerts management
 {: step}
@@ -88,9 +84,8 @@ Complete the following steps:
 
 1. In the console, click the **Navigation Menu** icon ![Navigation Menu icon](../icons/icon_hamburger.svg) **> Resource list**.
 2. Select your instance of {{site.data.keyword.logs_full_notm}}.
-3. In the {{site.data.keyword.logs_full_notm}} navigation, click the **Alerts** icon ![Alerts icon](../icons/alerts_icon.svg "Alerts") > **Alerts Management**.
+3. In the {{site.data.keyword.logs_full_notm}} navigation, click the **Alerts** icon ![Alerts icon](../icons/alerts_icon1.svg) > **Alerts Management**.
 4. Click **New alert**.
-
 
 ## Choose the type of alert to configure
 {: step}
@@ -117,7 +112,6 @@ Complete the following steps:
 
         Labels are key:value pairs that you can use later for quick searching.
 
-
 ## Define the alert flow
 {: step}
 {: #alerts-config-4-flow}
@@ -135,7 +129,6 @@ Complete the following steps:
 6. Select the **Group By** keys.
 
    The available keys will be the intersection group between the different alerts. For example, if *Alert A* is grouped by `Region` and by `Cluster`, and *Alert B* is grouped by `Region` and by `Pod`, the alert flow will only be able to be grouped by `Region`, and not by `Cluster` or `Pod`, since that is the only group by option available to both alerts in the flow. You can see which group by options are available for each alert in the alert builder by hovering over the alert and viewing the alert description.
-
 
 ## Configure the notification details
 {: step}
@@ -162,12 +155,10 @@ Complete the following steps:
 
     You must have an outbound integration defined to be able to add an integration. For more information, see [Configuring the integration with the Event Notifications service](/docs/cloud-logs?topic=cloud-logs-event-notifications-configure). 
 
-
 ## Set a schedule and what log content to include
 {: step}
 {: #alerts-config-6}
 {: ui}
-
 
 Complete the following steps:
 
@@ -189,7 +180,6 @@ Complete the following steps:
 When an alert is triggered, there are limitations to the amount of data that is included in the event. For more information on these limitations, see [Data size](/docs/cloud-logs?topic=cloud-logs-event-payload#event-payload-2).
 {: note}
 
-
 ## Save the alert configuration
 {: #alerts-config-7}
 {: step}
@@ -205,7 +195,6 @@ Complete the following steps:
     {: important}
 
 2. Click **CREATE ALERT**.
-
 
 ## Verifying your alert
 {: #alerts-config-next}

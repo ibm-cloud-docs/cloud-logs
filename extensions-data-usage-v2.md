@@ -2,7 +2,7 @@
 
 copyright:
   years:  2024, 2026
-lastupdated: "2026-11-25"
+lastupdated: "2026-12-10"
 
 keywords: views, extensions, saved views, manifest, directory layout
 
@@ -30,7 +30,6 @@ The key capabilities include:
 
 3. Proactive alerting on unexpected ingestion spikes before budget overruns occur.
 
-
 ## Before you begin
 {: #extensions-data-usage-v2-prereq}
 
@@ -40,7 +39,6 @@ Before you deploy this extension, make sure that the following requirements are 
 
 - A {{site.data.keyword.cos_full_notm}} data bucket and metrics bucket are attached to your {{site.data.keyword.logs_full_notm}} instance. For more information, see [Configuring the metrics bucket](/docs/cloud-logs?topic=cloud-logs-configure-metrics-bucket).
 - System metrics are enabled on your {{site.data.keyword.logs_full_notm}} instance. For more information, see [Enabling data usage metrics](/docs/cloud-logs?topic=cloud-logs-data-usage-metrics).
-
 
 ## Included alerts
 {: #extensions-data-usage-v2-included-alerts}
@@ -65,8 +63,3 @@ You can deploy any of the following predefined dashboards:
 
 - `High Level Data Usage Overview`: Use this dashboard to monitor real-time gauges that compare active versus blocked logs and metrics, view daily usage projections, review pillar breakdowns, and identify the top 10 applications by ingestion increase over the last 24 hours.
 - `Compare Last 24 Hours with Last Week`: Use this dashboard to compare the ingestion rate for the last 24 hours against the same day of the previous week to identify abnormal trends.
-
-
-
-
-

@@ -2,7 +2,7 @@
 
 copyright:
   years:  2024, 2026
-lastupdated: "2026-11-03"
+lastupdated: "2026-12-10"
 
 keywords:
 
@@ -37,7 +37,6 @@ In {{site.data.keyword.logs_full_notm}}, you aggregate data by using the DataPri
 - *Multi-Grouping method*: Use this method to combine multiple grouping statements or concatenate queries using multigroupby for efficient single-scan execution. For more information, see [multigroupby](/docs/cloud-logs?topic=cloud-logs-dataprime-ref-operators#multigroupby).
 
 
-
 ### Using large numeric values in {{site.data.keyword.logs_full_notm}}
 {: #query-about-8}
 
@@ -45,7 +44,6 @@ DataPrime supports numeric values up to a maximum of `2^53` (9,007,199,254,740,9
 {: note}
 
 Limitations in binary precision as defined by the IEEE 754 standard may cause certain decimal values to be **stored or displayed imprecisely**, even if they appear simple.
-
 
 ### Keyword data type in search queries in {{site.data.keyword.logs_full_notm}}
 {: #query-data-ui-explorer-keyword}
@@ -63,7 +61,6 @@ The syntax to use the keyword data type in your query is:
 
 {{site.data.keyword.logs_full_notm}} can not create a keyword type when a field is longer than 256 characters.
 {: important}
-
 
 ### Quering an empty array in {{site.data.keyword.logs_full_notm}}
 {: #query-about-7}
@@ -99,14 +96,12 @@ There are considerations when querying log data in the {{site.data.keyword.logs_
 - Logs in the [{{site.data.keyword.frequent-search}} pipeline](/docs/cloud-logs?topic=cloud-logs-tco-optimizer) are indexed. If your instance reaches its maximum amount of indexed fields, additional fields are unavailable to query. For more information on indexing and data mapping, see [Understanding indexing and field mapping](/docs/cloud-logs?topic=cloud-logs-indexing_mapping).
 - You can get a mapping exception when data that is ingested through the {{site.data.keyword.frequent-search}} data pipeline detects the same field sent by different log records with different types. Mapping exceptions make fields unavailable to query. For more information, see [Mapping exceptions](/docs/cloud-logs?topic=cloud-logs-query-mapping-exceptions).
 
-
 ## Refining query results (recommendations building queries)
 {: #query-about-refine-query}
 
 In {{site.data.keyword.logs_full}}, you can refine a query by adding filters, narrowing timeframes, using dynamic variables, creating parsing rules, and using exact matches.
 
 For more information, see [Refining query results in {{site.data.keyword.logs_full_notm}}](/docs/cloud-logs?topic=cloud-logs-query-refine).
-
 
 ## Querying data through the UI in {{site.data.keyword.logs_full_notm}}
 {: #query-about-ui-ov}
@@ -116,7 +111,7 @@ In {{site.data.keyword.logs_full_notm}}, you can query data in the UI through th
 
 You can also apply [filtering](/docs/cloud-logs?topic=cloud-logs-query-data-filter) in conjunction with searching using Lucene or DataPrime.
 
-After you define a query, you can save it for later reuse by creating a view. For more information, see [Launching views](/docs/cloud-logs?topic=cloud-logs-custom_views#custom_views_launch) and [Creating custom views](/docs/cloud-logs?topic=cloud-logs-custom_views&interface=ui#create_view){: external}.
+After you define a query, you can save it for later reuse by creating a view. For more information, see [Launching views](/docs/cloud-logs?topic=cloud-logs-custom_views#custom_views_launch) and [Creating custom views](/docs/cloud-logs?topic=cloud-logs-custom_views&interface=ui#custom_views_create){: external}.
 
 ### Querying data synchronously through the Logs Explorer UI in {{site.data.keyword.logs_full_notm}}
 {: #query-about-ui-explorer}
@@ -138,14 +133,11 @@ In {{site.data.keyword.logs_full_notm}}, you can query data through the *Logs Ex
 
 In {{site.data.keyword.logs_full_notm}}, you can query data asynchronously that is stored in the {{site.data.keyword.cos_full_notm}} data bucket through the **Logs Explorer > Archive** page.
 
-
-
 ## Querying data by using CLI commands in {{site.data.keyword.logs_full_notm}}
 {: #query-about-cli-ov}
 {: cli}
 
 In {{site.data.keyword.logs_full_notm}}, you can query log data synchronously by using the `ibmcloud logs query` CLI commands or asynchronously by using the `ibmcloud logs background-query` commands.
-
 
 ### Querying data asynchronously by using CLI commands in {{site.data.keyword.logs_full_notm}}
 {: #query-about-cli-ov-1}
@@ -157,8 +149,7 @@ The background query lets you run a query and fetch the results at a later point
 
 With the background query up to 1M records can be returned.
 
-For more information, see [Managing background queries through the CLI](/docs/cloud-logs?topic=cloud-logs-query-background&interface=cli#query-background-cli){: external}.
-
+For more information, see [Managing background queries through the CLI](/docs/cloud-logs?topic=cloud-logs-query-background&interface=cli#query-background-ov-cli){: external}.
 
 ### Querying data synchronously by using CLI commands in {{site.data.keyword.logs_full_notm}}
 {: #query-about-cli-ov-2}
@@ -176,7 +167,6 @@ For more information, see [Running synchronous queries through the CLI in {{site
 
 In {{site.data.keyword.logs_full_notm}}, you can query log data synchronously by using the method `POST /v1/query` or asynchronously by using the method `POST /v1/background_query`.
 
-
 ### Querying data asynchronously by using the API in {{site.data.keyword.logs_full_notm}}
 {: #query-about-api-ov-1}
 {: api}
@@ -187,7 +177,7 @@ The background query lets you run a query and fetch the results at a later point
 
 With the background query up to 1M records can be returned.
 
-For more information, see [Managing background queries through the API](/docs/cloud-logs?topic=cloud-logs-query-background&interface=cli#query-background-api).
+For more information, see [Managing background queries through the API](/docs/cloud-logs?topic=cloud-logs-query-background&interface=api#query-background-ov-api).
 
 ### Querying data synchronously by using the API in {{site.data.keyword.logs_full_notm}}
 {: #query-about-api-ov-2}

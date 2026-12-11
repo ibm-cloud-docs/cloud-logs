@@ -2,7 +2,7 @@
 
 copyright:
   years:  2024, 2026
-lastupdated: "2026-11-25"
+lastupdated: "2026-12-10"
 
 keywords:
 
@@ -11,7 +11,6 @@ subcollection: cloud-logs
 ---
 
 {{site.data.keyword.attribute-definition-list}}
-
 
 
 # Configuring metric alerts
@@ -32,7 +31,6 @@ Metric alerts are designed to monitor critical performance indicators surroundin
 - Check that you have an [{{site.data.keyword.en_short}} instance](/catalog/services/event-notifications){: external} that is in the same account as your {{site.data.keyword.logs_full_notm}} instance and permisions to configure resources in the {{site.data.keyword.en_short}} instance.
 - Check that the outbound integration between the {{site.data.keyword.logs_full_notm}} instance and the {{site.data.keyword.en_short}} instance is configured. For more information, see [Configuring an outbound integration to connect](/docs/cloud-logs?topic=cloud-logs-event-notifications-configure).
 
-
 ## Launch alerts management
 {: step}
 {: #alerts-config-1}
@@ -42,9 +40,8 @@ Complete the following steps:
 
 1. In the console, click the **Navigation Menu** icon ![Navigation Menu icon](../icons/icon_hamburger.svg) **> Resource list**.
 2. Select your instance of {{site.data.keyword.logs_full_notm}}.
-3. In the {{site.data.keyword.logs_full_notm}} navigation, click the **Alerts** icon ![Alerts icon](../icons/alerts_icon.svg "Alerts") > **Alerts Management**.
+3. In the {{site.data.keyword.logs_full_notm}} navigation, click the **Alerts** icon ![Alerts icon](../icons/alerts_icon1.svg "Alerts") > **Alerts Management**.
 4. Click **New alert**.
-
 
 ## Choose the type of alert to configure
 {: step}
@@ -73,7 +70,6 @@ Complete the following steps:
 
 
 
-
 ## Specify a metrics query
 {: step}
 {: #alerts-config-4a-metric}
@@ -88,7 +84,7 @@ With the query builder, you can construct a query without knowing PromQL syntax:
 
 2. Select a metric name.
 
-For more information, see [Query Builder](/docs/cloud-logs?topic=cloud-logs-widget_query_builder#qb_metrics).
+For more information, see [Query Builder](/docs/cloud-logs?topic=cloud-logs-widget_query_bulder).
 
 If you enter a PromQL query, you get auto-complete suggestions as you type.
 
@@ -100,7 +96,6 @@ application_error_count{area="x"}
 {: codeblock}
 
 Use the `by` aggregation operator to choose which dimensions (metric labels) to use to aggregate  and how to split your alert notification groups. For example, the query `sum by(instance) (node_filesystem_size_bytes)` returns the total `node_filesystem_size_bytes` for each instance.
-
 
 ## Specify the triggering condition
 {: step}
@@ -170,7 +165,6 @@ In **Group By**, you can configure up to 2 JSON fields whose values are aggregat
 
 - If you configure 2 values, matching logs will first be aggregated by the parent field, then by the child field. An alert will fire when the threshold meets the unique combination of both parent and child.
 
-
 ## Configure the notification details
 {: step}
 {: #alerts-config-5}
@@ -196,12 +190,10 @@ Complete the following steps:
 
     You must have an outbound integration defined to be able to add an integration. For more information, see [Configuring the integration with the Event Notifications service](/docs/cloud-logs?topic=cloud-logs-event-notifications-configure). 
 
-
 ## Set a schedule and what log content to include
 {: step}
 {: #alerts-config-6}
 {: ui}
-
 
 Complete the following steps:
 

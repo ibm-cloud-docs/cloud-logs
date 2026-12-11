@@ -2,7 +2,7 @@
 
 copyright:
   years:  2024, 2026
-lastupdated: "2026-02-23"
+lastupdated: "2026-12-10"
 
 keywords:
 
@@ -18,7 +18,6 @@ subcollection: cloud-logs
 
 You can customize the Slack messages sent through {{site.data.keyword.en_full_notm}} by using a template. For more information, see [Creating an {{site.data.keyword.en_short}} template](/docs/cloud-logs?topic=cloud-logs-event-notifications-create-template).
 {: shortdesc}
-
 
 ## Prereqs
 {: #event-notifications-slack-template-prereqs}
@@ -37,13 +36,11 @@ Read the following information:
     If a call to the Slack webhook URL fails even after retry attempts, the notification is lost.
 	{: important}
 
-
 ## Create a template by using the API
 {: #event-notifications-slack-template-api}
 {: api}
 
-
-To customize the Slack message, you can configure the template by using the [{{site.data.keyword.en_full_notm}} API](/apidocs/event-notifications#create-template).
+To customize the Slack message, you can configure the template by using the [{{site.data.keyword.en_full_notm}} API](/docs/apis/event-notifications#create-template).
 
 The following is an example Slack message template:
 
@@ -86,8 +83,6 @@ You can include `data.log_example` in a section if the size of the payload is le
 }
 ```
 {: codeblock}
-
-
 
 The following is a sample Slack template for Kubernetes logs including an `errorMsg` field.
 

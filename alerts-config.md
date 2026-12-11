@@ -2,7 +2,7 @@
 
 copyright:
   years:  2024, 2026
-lastupdated: "2026-11-25"
+lastupdated: "2026-12-10"
 
 keywords:
 
@@ -195,7 +195,7 @@ Trigger an alert. Once an alert is triggered and processed, the system sends not
 
 Complete the following steps:
 
-1. Open the *Alerts Management* page. For more information, see [Launch alerts management](#alerts-config-1).
+1. Open the *Alerts Management* page. For more information, see [Launch alerts management](/docs/cloud-logs?topic=cloud-logs-alerts-config&interface=ui#alerts-config-view).
 
 2. In the *Alert Definitions* list, find the alert. To narrow the list, select one or more alert types in the *Type* filter, or enter a name in the **Search by alert name** field.
 
@@ -221,6 +221,6 @@ To edit an alert, complete the following steps:
 
 2. Click the **Edit** icon.
 
-3. Change the alert configurations. For more information, see the sections earlier in this topic, beginning with [Choose the type of alert to configure](#alerts-config-2).
+3. Change the alert configurations. For more information, see the sections earlier in this topic, beginning with [Choose the type of alert to configure](/docs/cloud-logs?topic=cloud-logs-alerts-config&interface=ui#alerts-config-2).
 
 4. Click **Save changes**.

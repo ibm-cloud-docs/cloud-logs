@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years:  2024
-lastupdated: "2024-04-01"
+  years:  2024, 2026
+lastupdated: "2026-12-10"
 
 keywords:
 
@@ -58,7 +58,7 @@ If the source service is removed from the account, any policies that are created
 
 You can remove any authorization between services in the account if you are assigned the `Administrator` role on the target service. If you remove any access policies created by the source service for its dependent services, the source service is unable to complete the workflow or access the target service.
 
-To delete an authorization policy, use the [IAM Policy Management API](/apidocs/iam-policy-management#delete-policy) as in the following sample request:
+To delete an authorization policy, use the [IAM Policy Management API](/docs/apis/iam-policy-management#delete-policy) as in the following sample request:
 
 ```bash
 curl -X DELETE 'https://iam.cloud.ibm.com/v1/policies/$POLICY_ID' \
