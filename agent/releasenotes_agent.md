@@ -2,7 +2,7 @@
 
 copyright:
   years:  2024, 2026
-lastupdated: "2026-12-10"
+lastupdated: "2026-12-14"
 
 keywords:
 
@@ -22,6 +22,68 @@ Use these release notes to learn about updates to the {{site.data.keyword.agent}
 
 
 
+## 07 December 2026
+{: #logs-router-agent-dec0726}
+{: release-note}
+
+Release of the {{site.data.keyword.agent}} version 1.9.2
+:   {{site.data.keyword.agent}} version 1.9.2 is available for {{site.data.keyword.containerlong_notm}}, {{site.data.keyword.openshiftlong_notm}}, RHEL8, RHEL9, Ubuntu22, Ubuntu24, Ubuntu26, Debian12, and Windows.  This release is based on Fluent Bit [v5.0.11](https://fluentbit.io/announcements/v5.0.11/){: external}.
+
+   This version includes the following changes:
+
+   * Updated Fluent Bit major version to 5.0.11.
+   * Added support for Ubuntu 26 platform.
+   * Enabled Helm support for configuring input plugin capacity settings.
+
+   The below new {{site.data.keyword.agent}} packages are available.
+
+   Both packages are required for the installation.
+   {: note}
+
+   RHEL 8
+
+   * [https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-rhel8-1.9.2.rpm](https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-rhel8-1.9.2.rpm){: external}
+   * [https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-rhel8-1.9.2.rpm.sha256](https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-rhel8-1.9.2.rpm.sha256){: external}
+
+   RHEL 9
+
+   * [https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-1.9.2.rpm](https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-1.9.2.rpm){: external}
+   * [https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-1.9.2.rpm.sha256](https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-1.9.2.rpm.sha256){: external}
+
+   Ubuntu 22
+
+   *  [https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-ubuntu22-1.9.2.deb](https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-ubuntu22-1.9.2.deb){: external}
+   *  [https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-ubuntu22-1.9.2.deb.sha256](https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-ubuntu22-1.9.2.deb.sha256){: external}
+
+   Ubuntu 24
+
+   *  [https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-ubuntu24-1.9.2.deb](https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-ubuntu24-1.9.2.deb){: external}
+   *  [https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-ubuntu24-1.9.2.deb.sha256](https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-ubuntu24-1.9.2.deb.sha256){: external}
+
+   Ubuntu 26
+
+   *  [https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-ubuntu26-1.9.2.deb](https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-ubuntu26-1.9.2.deb){: external}
+   *  [https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-ubuntu26-1.9.2.deb.sha256](https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-ubuntu26-1.9.2.deb.sha256){: external}
+
+   Debian 12
+
+   * [https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-1.9.2.deb](https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-1.9.2.deb){: external}
+   * [https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-1.9.2.deb.sha256](https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-router-agent-1.9.2.deb.sha256){: external}
+
+   Windows
+
+   * [https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-agent-windows-1.9.2.zip](https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-agent-windows-1.9.2.zip){: external}
+   * [https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-agent-windows-1.9.2.zip.sha256](https://logs-router-agent-install-packages.s3.us.cloud-object-storage.appdomain.cloud/logs-agent-windows-1.9.2.zip.sha256){: external}
+
+## 23 November 2026
+{: #logs-router-agent-nov2326}
+{: release-note}
+
+Filter Kubernetes audit logs at the source
+:   You can now reduce the volume of Kubernetes API audit logs that are sent to {{site.data.keyword.logs_full_notm}} by configuring the {{site.data.keyword.agent}} to keep or exclude specific audit events. For more information, see [How do I manage Kubernetes audit logs in {{site.data.keyword.logs_full_notm}}](/docs/cloud-logs?topic=cloud-logs-kubernetes-audit-logs).
+
+Review Kubernetes service, API server, and worker node audit logs
+:   You can now forward Kubernetes API server audit logs to {{site.data.keyword.logs_full_notm}}, and review worker node audit logs and service audit logs to understand the operations that users start in your cluster. For more information, see [Reviewing service, API server, and worker node logs](/docs/cloud-logs?topic=cloud-logs-kubernetes-audit-logs-worker-node-logs).
 
 
 ## 14 September 2026
